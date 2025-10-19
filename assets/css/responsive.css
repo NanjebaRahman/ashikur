@@ -1,0 +1,134 @@
+@media (max-width: 768px) {
+    #nav{
+        padding: 10px !important;
+        box-shadow: rgba(17, 12, 46, 0.15) 0px 48px 100px 0px; ;
+    }
+    #nav .menu_btn{
+        background-color: transparent;
+        line-height: 0;
+        padding: 5px;
+        border: 1px solid #353535;
+        color: #353535;
+    }
+    .offcanvas{
+        max-width: 80%;
+    }
+    #banner .contains{
+        text-align: center;
+        padding: 30px 10px;
+    }
+    #banner .contains h4{
+        justify-content: center;
+    }
+    #banner .contains h2{
+        font-size: 42px;
+    }
+    #banner .contains p{
+        font-size: 16px;
+    }
+    #banner .btns a:last-child{
+        margin-left: 0;
+        margin-top: 20px;
+    }
+    .follow-section {
+        flex-direction: column;
+        gap: 10px;     
+    }
+    .social-icons a {
+        width: 30px;
+        height: 30px;
+        font-size: 14px;
+    }
+    #about .ellipse{
+        display: none;
+    }
+    #about .contains{
+        padding: 20px;
+    }
+    #about img{
+        transform: rotateY(-180deg);
+    }
+    #about{
+        background: linear-gradient( to bottom, #FFCC00,#FFF5CB);
+    }
+
+
+
+
+
+
+    #card-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    #card1, #card2, #card3 {
+        width: 90%;
+    }
+    #branding {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 25px;
+    }
+
+    #branding-left img {
+        width: 400px;
+        transform: rotate(0deg);
+        top: 20px;
+        margin-bottom: 20px;
+    }
+
+    #branding-right {
+        max-width: 100%;
+    }
+
+    #branding {
+        background-color: #F9D84A;
+    }
+
+    #branding-shape {
+        width: 40px;
+        height: 40px;
+        right: 20px;
+        bottom: 15px;
+    }
+
+    #design {
+        padding: 20px;
+    }
+    #design .details{
+        text-align: center !important;
+        margin-top: 20px;
+    }
+    #design .details h4 {
+        font-size: 35px;
+        text-align: left;
+    }
+    #design .details p {
+        font-size: 16px;
+        text-align: justify;
+    }
+    #experience .title::before {
+        top: -31px;
+        left: -36px;
+    }
+    #experience .title::after {
+        top: -20px;
+        left: -25px;
+    }
+    #experience{
+        padding: 30px 0 30px 50px;
+    }
+    #experience .title .linebar {
+        display: none;
+    }
+    #experience .container {
+        position: relative;
+    }
+    #experience .container::before {
+        content: "";
+        position: absolute;
+        border-right: 1px dashed #353535;
+        height: 100%;
+        left: -16px;
+    }
+}
